@@ -13,8 +13,7 @@ AQUI = pathlib.Path(__file__).parent
 # Ejemplo: {"n": 149, "killer": "Hans", "loc": "Camp Happy Trail",
 #           "url": "https://www.reddit.com/r/finalgirl/comments/..."}
 # "loc" con el nombre de la matriz (Camp Happy Trail, no Trails).
-RETO = {"n": 154, "killer": "Berith", "loc": "L'Armes Abbey",
-        "url": "https://www.reddit.com/r/finalgirl/comments/1y6xt9c/weekly_challenge_154_berith_at_larmes_abbey/"}
+RETO = None
 
 T = {
     "es": ("Reto de la semana", "en", "de victorias", "partidas", "Comenta tu partida en r/finalgirl"),
