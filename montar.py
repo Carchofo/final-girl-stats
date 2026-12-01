@@ -90,6 +90,7 @@ NAV = """<nav class="nav-sitio" aria-label="Secciones">
   <button type="button" class="mas" aria-expanded="false" aria-controls="nav-mas"
           aria-label="Más secciones">+</button>
   <div class="nav-mas" id="nav-mas" hidden>
+  <a href="empezar.html">Juego de mesa: por dónde empezar</a>
   <a href="halloween.html">🎃 Especial Halloween</a>
   <a href="crear-tier-list.html">Crea tu tier list</a>
   <a href="registrar.html">Registrar partida</a>
@@ -669,6 +670,24 @@ print("tops.html (tier list)")
 
 PAGINAS += [{"salida": "fichas.html", "prioridad": "0.9"}]
 PAGINAS += [{"salida": "tops.html", "prioridad": "0.9"}]
+
+# --- por dónde empezar (juego de mesa) ---------------------------------------
+import empezar
+em_title, em_desc, em_cuerpo = empezar.pagina("es")
+url_em = f"{DOMINIO}/{empezar.SALIDA}"
+(AQUI / empezar.SALIDA).write_text(
+    CABECERA.format(
+        title=em_title, desc=em_desc, url=url_em, imgurl=f"{DOMINIO}/img/vhs-final-girl.jpg",
+        ogtitle=em_title, ogdesc=em_desc,
+        jsonld=jsonld_de({"title": em_title, "desc": em_desc}, url_em),
+        robots="index,follow,max-image-preview:large" if INDEXAR else "noindex,nofollow",
+    ).replace("</head>", '<link rel="stylesheet" href="estilos.css?v=' + CSS_V + '"></head>')
+    + NAV.format(act_index="", act_salidas="", act_fichas="")
+    + '<div class="wrap"><header class="top">' + em_cuerpo
+    + '<footer><p>Vuelve a <a href="index.html">todas las estadísticas</a> o a las <a href="fichas.html">fichas</a>.</p></footer></div>'
+    + PIE, encoding="utf-8")
+print(empezar.SALIDA)
+PAGINAS += [{"salida": empezar.SALIDA, "prioridad": "0.9"}]
 
 # --- crear tier list ---------------------------------------------------------
 import tiermaker

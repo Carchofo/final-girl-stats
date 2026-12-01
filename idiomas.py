@@ -504,6 +504,8 @@ def generar(M):
         pags.append(("fichas.html", *hub(lang, pags), None))
         import tierlist
         pags.append(("tops.html", *tierlist.pagina(lang), None))
+        import empezar
+        pags.append((empezar.SALIDA, *empezar.pagina(lang), None))
         import tiermaker
         pags.append(("crear-tier-list.html", *tiermaker.pagina(lang), None))
         import halloween
@@ -631,6 +633,7 @@ def nav_de(lang, M):
     nav = nav.replace(">🎃 Especial Halloween<", ">🎃 Halloween special<" if lang == "en" else ">🎃 Halloween<")
     if lang != "en":
         nav = nav.replace('href="halloween.html"', 'href="../en/halloween.html"')
+    nav = nav.replace(">Juego de mesa: por dónde empezar<", ">" + {"en": "Board game: where to start", "fr": "Jeu de société : par où commencer", "de": "Brettspiel: wo anfangen", "it": "Gioco da tavolo: da dove iniziare"}[lang] + "<")
     serie = {"en": "Series", "fr": "Saison", "de": "Staffel", "it": "Stagione"}[lang]
     nav = re.sub(r">Temporada (\d+)<", lambda m: f">{serie} {m.group(1)}<", nav)
     return nav
