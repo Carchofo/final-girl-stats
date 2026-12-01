@@ -24,7 +24,7 @@
 "Berith": {"q": "Un angelo caduto che tenta le persone alla blasfemia e all'omicidio. Non compare lui stesso sulla plancia; compare Ursula, la suora che possiede.", "j": "Horror 3 e 7 punti salute, quelli di Ursula. Devi scacciarlo senza ucciderla, usando le Divine Blessings per aumentare le sue probabilità di sopravvivere. Non si muove nella prima parte della sua fase."},
 "Volk'ar": {"q": "Una cacciatrice aliena dalla pelle viola con sei occhi gialli ai lati del viso e lame sugli avambracci. Lascia le sue prede appese come trofei.", "j": "10 punti salute e Horror 4."},
 "Raptors": {"q": "Il killer di The Raptor Games, il quinto film della Serie 4, sull'Isla Lagarto.", "j": "Horror con dinosauri e Jurassic Park come riferimento. Porta Maud e Christina."},
-"Terror from Beyond": {"q": "", "j": ""},
+"Terror from Beyond": {"q": "Vignetta della serie 4: baccelli vegetali invasori che si impossessano delle persone. Come ogni vignetta non ha una mappa propria: si gioca su quella di un altro film (la maggior parte delle partite a Camp Happy Trail).", "j": ""},
 "Mort": {"q": "Felpa grigia con cappuccio, pantaloni rossi e neri e una maschera da fantasma con un occhio solo. Il killer di Shriek, ambientato a una convention di giochi da tavolo.", "j": "Horror 3 e nessuna salute finché non viene rivelato. Parte come uno di 10 sospettati, tutti killer di altri film: devi interrogare e mettere sotto pressione cinque di loro per escluderli."}
 },
 "cons": {
