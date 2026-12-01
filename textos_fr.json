@@ -24,7 +24,7 @@
 "Berith": {"q": "Un ange déchu qui pousse les gens au blasphème et au meurtre. Il n'apparaît pas lui-même sur le plateau ; c'est Ursula, la nonne qu'il possède, qui y figure.", "j": "Horror 3 et 7 points de vie, ceux d'Ursula. Il faut l'exorciser sans la tuer, en utilisant les Divine Blessings pour améliorer ses chances de survie. Il ne se déplace pas dans la première partie de sa phase."},
 "Volk'ar": {"q": "Une chasseresse alien à la peau violette, avec six yeux jaunes sur les côtés du visage et des lames sur les avant-bras. Elle laisse ses proies pendues comme trophées.", "j": "10 points de vie et Horror 4."},
 "Raptors": {"q": "Le tueur de The Raptor Games, le cinquième film de la Série 4, sur l'île de Lagarto.", "j": "Horreur de dinosaures avec Jurassic Park pour référence. Il apporte Maud et Christina."},
-"Terror from Beyond": {"q": "Une vignette qui n'a pas encore de fiche wiki à elle.", "j": ""},
+"Terror from Beyond": {"q": "", "j": ""},
 "Mort": {"q": "Sweat à capuche gris, pantalon rouge et noir et masque de fantôme à un œil. Le tueur de Shriek, qui se déroule dans une convention de jeux de société.", "j": "Horror 3 et aucun point de vie tant qu'il n'est pas révélé. Il commence parmi 10 suspects, tous des tueurs d'autres films : il faut interroger et mettre la pression à cinq d'entre eux pour les écarter."}
 },
 "cons": {
