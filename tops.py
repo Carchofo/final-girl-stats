@@ -574,7 +574,7 @@ def poner(cuerpo, lang):
     crea = {"es": "Crea tu tier list", "en": "Make your tier list", "fr": "Créez votre tier list",
             "de": "Tier List erstellen", "it": "Crea la tua tier list"}[lang]
     sec = seccion(lang).replace('<a class="ct-ir"', f'<a class="ct-tl" href="tops.html">{tl} →</a> '
-                                f'<a class="ct-tl" href="crear-tier-list.html">{crea} →</a> <a class="ct-ir"', 1)
+                                f'<a class="ct-tl" href="tier-list-maker.html">{crea} →</a> <a class="ct-ir"', 1)
     sec = sec.replace("  .ct-h2v {", "  .ct-tl { margin-right:14px; font-weight:600; font-size:14px; color:var(--blood); }\n  .ct-h2v {", 1)
     cuerpo = cuerpo[:k] + sec + cuerpo[k:]
     # La lista de pestañas que entiende el #hash del enlace.

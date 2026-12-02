@@ -25,7 +25,7 @@ T = {
         "dif": "Para pasar miedo de verdad", "dif_s": "Las cajas donde menos se gana. Para quien quiere sufrir.",
         "fac": "Para estrenarse esta noche", "fac_s": "Las cajas donde más se gana. Buenas para quien juega por primera vez.",
         "vic": "de victorias", "par": "partidas", "pts": "pts",
-        "fin": "¿Ya la has jugado? <a href=\"registrar.html\">Registra tu partida</a>, <a href=\"tops.html#comunidad\">vota tus tops</a> o <a href=\"crear-tier-list.html\">crea tu tier list</a>.",
+        "fin": "¿Ya la has jugado? <a href=\"registrar.html\">Registra tu partida</a>, <a href=\"tops.html#comunidad\">vota tus tops</a> o <a href=\"tier-list-maker.html\">crea tu tier list</a>.",
         "nota": "Cajas con al menos {m} partidas registradas.",
     },
     "en": {
@@ -38,7 +38,7 @@ T = {
         "dif": "To really get scared", "dif_s": "The boxes with the lowest win rate. For those who want to suffer.",
         "fac": "To start tonight", "fac_s": "The boxes with the highest win rate. Good for a first game.",
         "vic": "win rate", "par": "games", "pts": "pts",
-        "fin": "Already played it? <a href=\"registrar.html\">Log your game</a>, <a href=\"tops.html#comunidad\">vote your tops</a> or <a href=\"crear-tier-list.html\">make your tier list</a>.",
+        "fin": "Already played it? <a href=\"registrar.html\">Log your game</a>, <a href=\"tops.html#comunidad\">vote your tops</a> or <a href=\"tier-list-maker.html\">make your tier list</a>.",
         "nota": "Boxes with at least {m} logged games.",
     },
 }

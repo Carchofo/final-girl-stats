@@ -249,8 +249,8 @@ def pagina(lang):
              .replace(f'<h2>{tops.T[lang]["h2"]}</h2>', "", 1)
              .replace(f'<p class="sub">{tops.T[lang]["sub0"]}</p>', "", 1),
          '<div id="tier" style="margin-top:44px"></div>',
-         f'<div class="tm-ctabox"><a class="tm-cta" href="crear-tier-list.html">{CREA[lang]} →</a>'
-         f'<a href="crear-tier-list.html" aria-hidden="true" tabindex="-1"><img class="tm-tv" src="{pre}img/tv2.webp" alt="" width="160" height="106" loading="lazy"></a></div>',
+         f'<div class="tm-ctabox"><a class="tm-cta" href="tier-list-maker.html">{CREA[lang]} →</a>'
+         f'<a href="tier-list-maker.html" aria-hidden="true" tabindex="-1"><img class="tm-tv" src="{pre}img/tv2.webp" alt="" width="160" height="106" loading="lazy"></a></div>',
          f'<p class="sub tl-ley">{t["leyenda"].format(media=I.pc(m["wr"], lang))}</p>',
          f'<p class="tl-aviso">{t["aviso"]}</p>',
          f'<h2>{t["cajas"]}</h2>', _tier(cajas, lang, pre, True),

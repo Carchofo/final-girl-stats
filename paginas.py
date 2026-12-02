@@ -481,7 +481,7 @@ def tipo_ld(salida):
     s = salida.rsplit("/", 1)[-1]
     if s == "salidas.html":
         return "Article"
-    if s in ("crear-tier-list.html", "registrar.html"):
+    if s in ("tier-list-maker.html", "registrar.html"):
         return "WebApplication"
     return "Dataset"
 

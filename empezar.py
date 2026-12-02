@@ -10,7 +10,7 @@ import json
 import idiomas as I
 import paginas as P
 
-SALIDA = "empezar.html"
+SALIDA = "where-to-start.html"
 
 # Elección editorial (por orden). Si una deja de existir en los datos, se salta.
 PARA_EMPEZAR = ["The Happy Trails Horror", "Once Upon a Full Moon", "Frightmare on Maple Lane"]

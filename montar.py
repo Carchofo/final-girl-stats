@@ -90,9 +90,9 @@ NAV = """<nav class="nav-sitio" aria-label="Secciones">
   <button type="button" class="mas" aria-expanded="false" aria-controls="nav-mas"
           aria-label="Más secciones">+</button>
   <div class="nav-mas" id="nav-mas" hidden>
-  <a href="empezar.html">Juego de mesa: por dónde empezar</a>
+  <a href="where-to-start.html">Juego de mesa: por dónde empezar</a>
   <a href="halloween.html">🎃 Especial Halloween</a>
-  <a href="crear-tier-list.html">Crea tu tier list</a>
+  <a href="tier-list-maker.html">Crea tu tier list</a>
   <a href="registrar.html">Registrar partida</a>
   <a href="index.html#tops">Extremos</a>
   <a href="index.html#cajas">Películas</a>
@@ -692,8 +692,8 @@ PAGINAS += [{"salida": empezar.SALIDA, "prioridad": "0.9"}]
 # --- crear tier list ---------------------------------------------------------
 import tiermaker
 tm_title, tm_desc, tm_cuerpo = tiermaker.pagina("es")
-url_tm = f"{DOMINIO}/crear-tier-list.html"
-(AQUI / "crear-tier-list.html").write_text(
+url_tm = f"{DOMINIO}/tier-list-maker.html"
+(AQUI / "tier-list-maker.html").write_text(
     CABECERA.format(
         title=tm_title, desc=tm_desc, url=url_tm, imgurl=f"{DOMINIO}/img/vhs-final-girl.jpg",
         ogtitle=tm_title, ogdesc=tm_desc,
@@ -704,8 +704,8 @@ url_tm = f"{DOMINIO}/crear-tier-list.html"
     + '<div class="wrap"><header class="top">' + tm_cuerpo
     + '<footer><p>Vuelve a <a href="index.html">todas las estadísticas</a> o a los <a href="tops.html">tops y la tier list</a>.</p></footer></div>'
     + PIE, encoding="utf-8")
-print("crear-tier-list.html")
-PAGINAS += [{"salida": "crear-tier-list.html", "prioridad": "0.8"}]
+print("tier-list-maker.html")
+PAGINAS += [{"salida": "tier-list-maker.html", "prioridad": "0.8"}]
 
 # --- especial Halloween ---------------------------------------------------------
 import halloween
@@ -866,3 +866,15 @@ buscador.montar()
 # --- sello en texto plano: fecha de los datos y qué es Final Girl (para bots sin JS)
 print("sello en", paginas.sellar(AQUI), "páginas")
 paginas.resumir_portadas(AQUI)
+
+# --- URLs viejas -> nuevas (dic 2026): página mínima que redirige, canonical a la nueva
+VIEJAS = {"crear-tier-list.html": "tier-list-maker.html", "empezar.html": "where-to-start.html"}
+for _pre in ["", "en/", "fr/", "de/", "it/"]:
+    for _v, _n in VIEJAS.items():
+        (AQUI / _pre / _v).write_text(
+            f'<!doctype html><html><head><meta charset="utf-8"><title>Final Girl Stats</title>'
+            f'<link rel="canonical" href="{DOMINIO}/{_pre}{_n}"><meta name="robots" content="noindex">'
+            f'<meta http-equiv="refresh" content="0;url={_n}"></head>'
+            f'<body><a href="{_n}">{_n}</a><script>location.replace("{_n}"+location.hash)</script></body></html>\n',
+            encoding="utf-8")
+print("redirecciones viejas:", len(VIEJAS) * 5)

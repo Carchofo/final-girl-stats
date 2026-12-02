@@ -507,7 +507,7 @@ def generar(M):
         import empezar
         pags.append((empezar.SALIDA, *empezar.pagina(lang), None))
         import tiermaker
-        pags.append(("crear-tier-list.html", *tiermaker.pagina(lang), None))
+        pags.append(("tier-list-maker.html", *tiermaker.pagina(lang), None))
         import halloween
         if lang in halloween.T:
             pags.append((halloween.SALIDA, *halloween.pagina(lang), None))
