@@ -1,6 +1,6 @@
 # Final Girl Stats
 
-Sitio estático. Dos páginas: estadísticas de 15.448 partidas y la chuleta de salidas.
+Sitio estático. Dos páginas: estadísticas de 15.465 partidas y la chuleta de salidas.
 
 ## Montar
 
